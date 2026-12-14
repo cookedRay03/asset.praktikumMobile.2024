@@ -2,19 +2,20 @@
 import * as Notifications from 'expo-notifications';
 
 // CODELAB 1: REPEATING DAILY ALARM TRIGGER
-export async function scheduleDailyLunchReminder() {
+export async function scheduleFiveSecondNotification() {
   await Notifications.scheduleNotificationAsync({
     content: {
-      title: 'Tactical HQ Ration Alert',
-      body: 'Operative lunch break starts now. Order field supplies before nodes close.',
+      title: "Lunchtime Operative! 🍲",
+      body: "Your favorite Level 5 Seblak spot is open. Order now before it sells out!",
       sound: true,
-      data: { promoCode: 'TACTICAL99' },
+      data: { promoCode: "EATGOOD99" },
     },
     trigger: {
-      type: Notifications.SchedulableTriggerInputTypes./* ??? */,
-      hour: /* ??? */,
-      minute: /* ??? */,
-      repeats: /* ??? */,
-    } as any,
+      // 💡 Hint: Use DAILY trigger type from SchedulableTriggerInputTypes
+      type: Notifications.SchedulableTriggerInputTypes.___,
+      hour: ___,
+      minute: ___,
+      repeats: ___,
+    },
   });
 }
